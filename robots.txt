@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://lamn17.github.io/Lamn17.io/sitemap.xml
