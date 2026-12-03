@@ -1,0 +1,131 @@
+% This file is generated automatically. Do not edit directly.
+% Source directory: _bibliography/papers
+
+% -----------------------------------------------------------------------------
+% Source: _bibliography/papers/2025-Nguyen2512-YOLOv5.bib
+% -----------------------------------------------------------------------------
+
+@INPROCEEDINGS{11365041,
+    AUTHOR={Lam Phuong Nguyen and Duc Tai Phan and Thanh Trung Nguyen and Nhut Minh Nguyen and Duc Ngoc Minh Dang},
+    TITLE={YOLOv5-Powered Smart Parking System with IoT-Based Real-Time Slot Monitoring},
+    BOOKTITLE={2025 RIVF International Conference on Computing and Communication Technologies (RIVF 2025)},
+    booktitle_url={https://rivf2025.org/},
+    ADDRESS={Ho Chi Minh City, Vietnam},
+    PAGES={693-698},
+    MONTH={dec},
+    YEAR={2025},
+    selected = {true},
+    preview={YOLOv5.png},
+    ABSTRACT={Finding a parking space has become a daily struggle in an era of rapid urbanization and increasing car ownership, contributing to traffic congestion, lost time, and environmental stress. To transform urban parking management, this study presents a novel Smart Parking System (SPS) that seamlessly integrates deep learning and Internet of Things (IoT) technologies. Our SPS delivers a streamlined workflow, featuring real-time slot occupancy detection via a fine-tuned YOLOv5 model analyzing camera feeds, automated entry/exit handling triggered by IoT sensors, and a specialized License Plate Recognition (LPR) model. Additionally, it includes secure cloud-based data logging for effortless tracking and billing. The web dashboard provides real-time, color-coded visualizations of slot availability, supporting efficient parking management. Experimental evaluation demonstrates an accuracy of 90% in license plate recognition and over 99.5% in slot occupancy detection, highlighting the system's reliability and practical applicability for smart city deployment.},
+    KEYWORDS = {YOLO;Analytical models;Smart cities;Automated parking;Real-time systems;Internet of Things;License plate recognition;Monitoring;Traffic congestion;Intelligent sensors;Smart Parking System;License Plate Recognition;Real-Time Slot Monitoring;YOLOv5;Optical Character Recognition;Computer Vision},
+    abbr={RIVF'25},
+    doi={10.1109/RIVF68649.2025.11365041},
+    isbn={979-8-3315-7790-2},
+    html={https://ieeexplore.ieee.org/document/11365041},
+    bibtex_show={true},
+}
+
+% -----------------------------------------------------------------------------
+% Source: _bibliography/papers/2026-Nguyen2610-DVAL.bib
+% -----------------------------------------------------------------------------
+
+@INPROCEEDINGS{Phuo2610:DVAL,
+  AUTHOR="Lam Phuong Nguyen and Duc Tai Phan and Duc-Hieu Hoang and Tri Nguyen Thai and Cuong Tuan Nguyen and Duc Ngoc Minh Dang",
+  TITLE="{DVAL:} Detector and {Vision-Language} Active Learning for Traffic Sign Detection",
+  BOOKTITLE="2026 International Conference on Advanced Technologies for Communications (ATC'26)",
+  booktitle_url={https://atc-conf.org/},
+  ADDRESS="Quy Nhon, Vietnam",
+  PAGES=6,
+  DAYS=15,
+  MONTH=oct,
+  YEAR=2026,
+  abbr={ATC'26},
+  code={https://github.com/Lamn17/DVAL},
+  bibtex_show={true},
+  selected={true},
+  preview={DVAL.png},
+  ABSTRACT="Traffic sign detection (TSD) is important for intelligent transportation
+systems and autonomous driving, but training reliable detectors requires
+costly manual annotation of bounding boxes and class labels. To reduce this
+effort, we propose Detector and Vision-Language Active Learning (DVAL), a
+two-stage active learning (AL) framework for TSD. AL reduces annotation
+cost by iteratively selecting the most informative unlabeled samples under
+a limited labeling budget. In the first stage, a You Only Look Once (YOLO)
+detector is trained on the current labeled set. Based on these predictions,
+we introduce Detection Difficulty Uncertainty Sampling (DDUS), which
+estimates detection uncertainty based on class-level classification and
+localization difficulty to select candidate images from the unlabeled pool.
+In the second stage, YOLO-predicted boxes are used to crop traffic sign
+regions, which are processed by Multi-modal Prompt Learning (MaPLe) as a
+vision-language prompt learning module. The entropy from MaPLe and the
+prediction mismatch between YOLO and MaPLe are combined into an image score
+to select the final query images for annotation. Experiments are conducted
+on two TSD datasets, namely the German Traffic Sign Detection Benchmark
+(GTSDB) and the Vietnamese Traffic Sign Detection Database 100 (VTSDB100),
+using YOLO11-Nano as the detector. With 50\% of the training images
+labeled, DVAL achieves 0.9762 mAP(at)50 and 0.8419 mAP(at)50:95 on GTSDB,
+compared with 0.9813 and 0.8535 from fully supervised training. On
+VTSDB100, DVAL achieves 0.9616 mAP(at)50 and 0.7593 mAP(at)50:95, compared
+with 0.9702 and 0.8158 from fully supervised training. DVAL also achieves
+the highest mAP(at)50 among the compared AL methods on both datasets,
+showing competitive detection performance with fewer labeled images."
+}
+
+% -----------------------------------------------------------------------------
+% Source: _bibliography/papers/2026-Nguyen2611-RACEC.bib
+% -----------------------------------------------------------------------------
+
+@INPROCEEDINGS{Nguyen2611:RACEC,
+  AUTHOR={Lam Phuong Nguyen and Duc Tai Phan and Tri Nguyen Thai and Duc Ngoc Minh Dang},
+  TITLE={Redundancy-Aware Within-Cluster Selection for Active Learning with Vision-Language Models},
+  BOOKTITLE={The 1st International Conference on Electrical, Electronics and Intelligent Systems (ICEEIS 2026)},
+  booktitle_url={https://iceeis2026.hcmute.edu.vn/},
+  ADDRESS={Ho Chi Minh City, Vietnam},
+  DAYS=26,
+  MONTH=nov,
+  YEAR=2026,
+  abbr={ICEEIS'26},
+  preview={RACEC.png},
+  code={https://github.com/Lamn17/RA-CEC},
+  KEYWORDS={Active learning, vision-language models, prompt learning},
+  selected={true},
+  bibtex_show={true},
+  ABSTRACT={Vision-language models (VLMs) can classify images with text prompts, but adaptation to a new domain still needs labeled examples. Active learning (AL) can reduce the number of labels required. Methods that use uncertainty may select outliers or repeated examples, while diversity methods may overlook uncertainty. Calibrated Entropy-weighted Clustering (CEC) combines calibrated entropy with uncertainty from nearby examples to weight clusters, then selects the sample nearest to each center. This final step does not account for similarity to labeled samples or to other samples chosen in the same round. We propose Redundancy-Aware CEC (RA-CEC), which keeps CEC's procedure but replaces its final selection step with a greedy score for informativeness, cluster representation, and novelty. It adds no learnable acquisition parameters or dataset-specific weights. We test six datasets with CLIP ViT-B/16 and CoOp at total label budgets of 1\%, 2\%, and 5\%, plus three-dataset tests with MaPLe and MobileCLIP-S0. From the displayed average rows, RA-CEC exceeds CEC by 0.6, 0.9, and 0.7 points with CoOp and 1.1, 1.5, and 1.6 points with MaPLe. With MobileCLIP-S0, it is 1.2 points lower at 1\%, but 0.6 and 1.0 points higher at 2\% and 5\%. Ablations show that novelty lowers measured batch similarity, while representativeness has the largest effect on accuracy. Overall, RA-CEC yields modest gains in some settings, with effects that vary by method and budget, and adds no learnable acquisition parameters.}
+}
+
+% -----------------------------------------------------------------------------
+% Source: _bibliography/papers/2026-Phan2607-R3CEC.bib
+% -----------------------------------------------------------------------------
+
+@INPROCEEDINGS{Phan2610R3CEC,
+AUTHOR="Duc Tai Phan and Lam Phuong Nguyen and Nam Van Hai Phan and Tri Nguyen Thai and Duc Ngoc Minh Dang",
+TITLE="{Three-Rank} Calibrated {Entropy-Weighted} Clustering for Active Learning with {Vision-Language} Models",
+BOOKTITLE="The 5th International Conference on Intelligence of Things 2026 (ICITconf'2026)",
+booktitle_url={https://icitconf.org/},
+ADDRESS="Seoul, South Korea",
+DAYS=15,
+MONTH=oct,
+YEAR=2026,
+preview={R3CEC.png},
+abbr={ICIT'26},
+bibtex_show={true},
+selected={true},
+ABSTRACT="Vision-language models (VLMs) provide strong transferable representations
+for visual recognition, but adapting them to downstream tasks remains
+challenging when labeled data are scarce. Active learning (AL) addresses
+this issue by selecting informative unlabeled samples for annotation;
+however, recent VLM-oriented solutions, such as Calibrated Entropy-weighted
+Clustering (CEC), select the final query from each cluster using a
+nearest-center rule. This rule is representative, but it does not consider
+whether a candidate is predicted to belong to a class with few labeled
+examples. To address this limitation, we propose Three-Rank Calibrated
+Entropy-weighted Clustering (R3-CEC), a parameter-free extension of CEC
+that replaces the final within-cluster selection step with rank aggregation
+over residual class coverage, informativeness, and representativeness.
+Experiments on six image classification benchmarks across multiple
+prompt-learning baselines show that R3-CEC improves over CEC in the main
+setting across multiple budget settings, with gains of +3.2\%, +1.4\%, and
++0.2\%. These results indicate that R3-CEC is a simple and practical query
+strategy for annotation-efficient VLM adaptation, with potential
+applications in label-scarce visual recognition scenarios."
+}

@@ -1,0 +1,95 @@
+{
+  "basics": {
+    "name": "Lam Phuong Nguyen",
+    "label": "AI Engineer",
+    "image": "",
+    "email": "nguyenphuonglam.st@tdtu.edu.vn",
+    "summary": "I received the B.Eng. degree in Electronics and Telecommunications from Ton Duc Thang University, Vietnam, in 2025, and I am currently pursuing the M.Eng. degree in Telecommunications at the same university. My research interests include machine learning, computer vision, active learning, few-shot learning, and their applications in telecommunications. I am particularly interested in efficient deep learning and the optimization of computer vision models for resource-constrained edge devices.",
+    "location": {
+      "city": "Ho Chi Minh City",
+      "countryCode": "VN",
+      "region": "Ho Chi Minh City"
+    }
+  },
+  "work": [
+    {
+      "name": "ARAR",
+      "position": "AI Engineer",
+      "url": "",
+      "startDate": "2026-10",
+      "summary": ""
+    },
+    {
+      "name": "FPT Telecom",
+      "position": "Security Operations Center (SOC)",
+      "url": "https://fpt.vn/",
+      "startDate": "2025-10",
+      "endDate": "2026-04",
+      "summary": ""
+    }
+  ],
+  "education": [
+    {
+      "institution": "Ton Duc Thang University",
+      "url": "https://tdtu.edu.vn/",
+      "area": "Electronics and Telecommunications",
+      "studyType": "Bachelor",
+      "startDate": "2021",
+      "endDate": "2025"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Consolation Prize, IoT Contest Innovation 2024",
+      "date": "2024",
+      "awarder": "Nguyen Tat Thanh University (NTTU)",
+      "summary": ""
+    }
+  ],
+  "publications": [
+    {
+      "citationKey": "Nguyen2611:RACEC",
+      "name": "Redundancy-Aware Within-Cluster Selection for Active Learning with Vision-Language Models",
+      "publisher": "The 1st International Conference on Electrical, Electronics and Intelligent Systems (ICEEIS 2026)",
+      "releaseDate": "2026-11",
+      "url": "https://iceeis2026.hcmute.edu.vn/",
+      "booktitle_url": "https://iceeis2026.hcmute.edu.vn/"
+    },
+    {
+      "citationKey": "Phuo2610:DVAL",
+      "name": "DVAL: Detector and Vision-Language Active Learning for Traffic Sign Detection",
+      "publisher": "2026 International Conference on Advanced Technologies for Communications (ATC'26)",
+      "releaseDate": "2026-10",
+      "url": "https://atc-conf.org/",
+      "booktitle_url": "https://atc-conf.org/"
+    },
+    {
+      "citationKey": "Phan2610R3CEC",
+      "name": "Three-Rank Calibrated Entropy-Weighted Clustering for Active Learning with Vision-Language Models",
+      "publisher": "The 5th International Conference on Intelligence of Things 2026 (ICITconf'2026)",
+      "releaseDate": "2026-10",
+      "url": "https://icitconf.org/",
+      "booktitle_url": "https://icitconf.org/"
+    },
+    {
+      "citationKey": "11365041",
+      "name": "YOLOv5-Powered Smart Parking System with IoT-Based Real-Time Slot Monitoring",
+      "publisher": "2025 RIVF International Conference on Computing and Communication Technologies (RIVF 2025)",
+      "releaseDate": "2025-12",
+      "url": "https://ieeexplore.ieee.org/document/11365041",
+      "booktitle_url": "https://rivf2025.org/"
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Fluent",
+      "icon": ""
+    },
+    {
+      "language": "Vietnamese",
+      "fluency": "Native",
+      "icon": ""
+    }
+  ]
+}
