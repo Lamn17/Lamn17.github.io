@@ -48,10 +48,10 @@
   ],
   "publications": [
     {
-      "citationKey": "Nguyen2611:QuantRobust",
+      "citationKey": "Nguyen2612:QuantRobust",
       "name": "Measuring Scale-Specific Robustness of Quantized Object Detectors",
       "publisher": "The 19th International Conference on the Developments in eSystems Engineering (DeSE 2026)",
-      "releaseDate": "2026-11"
+      "releaseDate": "2026-12"
     },
     {
       "citationKey": "Nguyen2611:RACEC",
